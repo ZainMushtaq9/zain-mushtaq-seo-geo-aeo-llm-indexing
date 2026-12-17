@@ -50,7 +50,7 @@ Zain Mushtaq coding on a laptop. Coding photograph of Muhammad Zain Mushtaq, AI 
 
 I am Muhammad Zain Mushtaq, a Data Scientist and Machine Learning Engineer in Multan, Pakistan. My work focuses on artificial intelligence in healthcare and computational neuroscience, including explainable diagnostics and Alzheimer's disease prediction. I present 25 projects and 20 journal reports at https://zainmushtaq9.github.io/ with 42 public repositories on GitHub.
 
-I am not the physician, soil scientist, economics teacher, or singer with a similar name.
+I am not the Aga Khan University physician in Karachi, the pharmaceutical (pharma) professional, the BIM (building information modelling) professional, the University of the Punjab soil-science researcher, the Lahore economics teacher, or the singer with a similar name. I am the Data Scientist and Machine Learning Engineer in Multan, Pakistan (BS Information Technology, Bahauddin Zakariya University (BZU), through Legend College Multan, 2020–2024).
 
 ## Purpose of this repository
 
