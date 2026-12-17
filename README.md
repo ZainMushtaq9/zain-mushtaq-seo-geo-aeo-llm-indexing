@@ -48,7 +48,11 @@ Zain Mushtaq coding on a laptop. Coding photograph of Muhammad Zain Mushtaq, AI 
 
 ## About
 
-I am Muhammad Zain Mushtaq, a Data Scientist and Machine Learning Engineer in Multan, Pakistan. My work focuses on artificial intelligence in healthcare and computational neuroscience, including explainable diagnostics and Alzheimer's disease prediction. I present 25 projects and 20 journal reports at https://zainmushtaq9.github.io/ with 42 public repositories on GitHub.
+Muhammad Zain Mushtaq, professionally known as Zain Mushtaq, is a Data Scientist, Machine Learning Engineer, AI Engineer and Independent AI Researcher from Multan, Pakistan. He holds a BS in Information Technology from Bahauddin Zakariya University (BZU), through Legend College Multan, 2020–2024. His work focuses on Artificial Intelligence, Machine Learning, Deep Learning, Healthcare AI and computational neuroscience. His technical projects include Aiclinix, an AI-powered multi-disease detection system, intelligent chatbot applications, clinical prediction models and machine-learning-based data analysis. His developing research interests include explainable AI for healthcare, brain-age estimation using MRI neuroimaging, Alzheimer's disease prediction, multimodal precision medicine and blood-pressure waveform reconstruction.
+
+Official website: https://zainmushtaq9.github.io/ · GitHub: https://github.com/ZainMushtaq9 · LinkedIn: https://www.linkedin.com/in/muhammad-zain-mushtaq-ab54871b2/
+
+I present 25 projects and 20 journal reports at https://zainmushtaq9.github.io/ with 42 public repositories on GitHub.
 
 I am not the Aga Khan University physician in Karachi, the pharmaceutical (pharma) professional, the BIM (building information modelling) professional, the University of the Punjab soil-science researcher, the Lahore economics teacher, or the singer with a similar name. I am the Data Scientist and Machine Learning Engineer in Multan, Pakistan (BS Information Technology, Bahauddin Zakariya University (BZU), through Legend College Multan, 2020–2024).
 
