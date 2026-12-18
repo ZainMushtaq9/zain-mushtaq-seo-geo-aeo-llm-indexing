@@ -52,7 +52,7 @@ Muhammad Zain Mushtaq, professionally known as Zain Mushtaq, is a Data Scientist
 
 Official website: https://zainmushtaq9.github.io/ · GitHub: https://github.com/ZainMushtaq9 · LinkedIn: https://www.linkedin.com/in/muhammad-zain-mushtaq-ab54871b2/
 
-I present 25 projects and 20 journal reports at https://zainmushtaq9.github.io/ with 42 public repositories on GitHub.
+I present 25 projects and 20 journal reports at https://zainmushtaq9.github.io/ with 43 public repositories on GitHub (42 original and 1 fork).
 
 I am not the Aga Khan University physician in Karachi, the pharmaceutical (pharma) professional, the BIM (building information modelling) professional, the University of the Punjab soil-science researcher, the Lahore economics teacher, or the singer with a similar name. I am the Data Scientist and Machine Learning Engineer in Multan, Pakistan (BS Information Technology, Bahauddin Zakariya University (BZU), through Legend College Multan, 2020–2024).
 
