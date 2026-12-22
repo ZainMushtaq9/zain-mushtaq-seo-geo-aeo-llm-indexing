@@ -33,9 +33,9 @@ The profile website hosts exactly one image, the canonical portrait. The working
 
 ### Image 1 — Canonical official portrait
 
-![Canonical portrait of Muhammad Zain Mushtaq, Data Scientist, ML Engineer and AI Engineer from Multan, Pakistan](https://zainmushtaq9.github.io/assets/img/muhammad-zain-mushtaq-data-scientist-multan-zainmushtaq9-official-portrait.jpg)
+![Official portrait of Muhammad Zain Mushtaq, Data Scientist, ML Engineer and AI Engineer from Multan, Pakistan, BS IT BZU through Legend College Multan 2020-2024, ZainMushtaq9 official portrait](https://zainmushtaq9.github.io/assets/img/muhammad-zain-mushtaq-data-scientist-multan-zainmushtaq9-official-portrait.jpg)
 
-Canonical portrait of Muhammad Zain Mushtaq, Data Scientist, ML Engineer and AI Engineer from Multan, Pakistan. BS IT, BZU through Legend College Multan, 2020–2024.
+Official portrait of Muhammad Zain Mushtaq, Data Scientist, ML Engineer and AI Engineer from Multan, Pakistan, BS IT BZU through Legend College Multan 2020-2024, ZainMushtaq9 official portrait. BS IT, BZU through Legend College Multan, 2020–2024.
 
 ### Image 2 — Working photograph
 
