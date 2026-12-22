@@ -39,13 +39,13 @@ Canonical portrait of Muhammad Zain Mushtaq, Data Scientist, ML Engineer and AI 
 
 ### Image 2 — Working photograph
 
-![Muhammad Zain Mushtaq working on a laptop — Data Scientist, ML Engineer and AI Engineer from Multan, Pakistan](https://raw.githubusercontent.com/ZainMushtaq9/ZainMushtaq9/main/assets/muhammad-zain-mushtaq-data-scientist-multan-zainmushtaq9-working.webp)
+![Muhammad Zain Mushtaq working on a laptop — Data Scientist, ML Engineer and AI Engineer from Multan, Pakistan](https://raw.githubusercontent.com/ZainMushtaq9/ZainMushtaq9/main/assets/muhammad-zain-mushtaq-data-scientist-multan-zainmushtaq9-working.jpg)
 
 Muhammad Zain Mushtaq working on a laptop in Multan, Pakistan. Face-visible working photograph of the same person as the canonical portrait; not a namesake and not the canonical portrait. BS IT, BZU through Legend College Multan, 2020–2024.
 
 ### Image 3 — Coding photograph
 
-![Zain Mushtaq coding on a laptop — Muhammad Zain Mushtaq, AI and Machine Learning Engineer, Multan, Pakistan](https://raw.githubusercontent.com/ZainMushtaq9/ZainMushtaq9/main/assets/muhammad-zain-mushtaq-data-scientist-multan-zainmushtaq9-coding.webp)
+![Zain Mushtaq coding on a laptop — Muhammad Zain Mushtaq, AI and Machine Learning Engineer, Multan, Pakistan](https://raw.githubusercontent.com/ZainMushtaq9/ZainMushtaq9/main/assets/muhammad-zain-mushtaq-data-scientist-multan-zainmushtaq9-coding.jpg)
 
 Zain Mushtaq coding on a laptop. Coding photograph of Muhammad Zain Mushtaq, AI and Machine Learning Engineer from Multan, Pakistan; the same person as the canonical portrait, not a namesake and not the canonical portrait. BS IT, BZU through Legend College Multan, 2020–2024.
 
